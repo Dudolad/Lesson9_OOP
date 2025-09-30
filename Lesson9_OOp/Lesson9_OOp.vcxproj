@@ -125,9 +125,11 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Lesson9_OOp.cpp" />
+    <ClCompile Include="Printer.cpp" />
     <ClCompile Include="Scaner.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Printer.h" />
     <ClInclude Include="Scaner.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
